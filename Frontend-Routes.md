@@ -1,5 +1,3 @@
-# Frontend Routes
-
 ## Splash Page 
 `/`
 * The landing page for all new users 
