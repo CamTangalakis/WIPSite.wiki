@@ -1,16 +1,16 @@
 # Wireframes 
 
 ## Splash Page
-![Splash Page](https://mail.google.com/mail/u/0?ui=2&ik=aaa940cc18&attid=0.1&permmsgid=msg-f:1719073369802229691&th=17db601f2de547bb&view=att&disp=safe)
+![Splash Page](file:///C:/Users/camil/Downloads/IMG_1317.PNG)
 
 ## Home Page 
-![Home Page](https://mail.google.com/mail/u/0?ui=2&ik=aaa940cc18&attid=0.7&permmsgid=msg-f:1719073369802229691&th=17db601f2de547bb&view=att&disp=safe)
+![Home Page](file:///C:/Users/camil/Downloads/IMG_1322.PNG)
 
 ## Profile Page 
-![Profile Page ](https://mail.google.com/mail/u/0?ui=2&ik=aaa940cc18&attid=0.3&permmsgid=msg-f:1719073369802229691&th=17db601f2de547bb&view=att&disp=safe)
+![Profile Page ](file:///C:/Users/camil/Downloads/IMG_1319.PNG)
 
 ## Project Page 
-![Project Page ](https://mail.google.com/mail/u/0?ui=2&ik=aaa940cc18&attid=0.9&permmsgid=msg-f:1719073369802229691&th=17db601f2de547bb&view=att&disp=safe)
+![Project Page ](file:///C:/Users/camil/Downloads/IMG_1323.PNG)
 
 ## Search Page 
-![Search Page ](https://mail.google.com/mail/u/0?ui=2&ik=aaa940cc18&attid=0.5&permmsgid=msg-f:1719073369802229691&th=17db601f2de547bb&view=att&disp=safe)
+![Search Page ](file:///C:/Users/camil/Downloads/IMG_1321.PNG)
