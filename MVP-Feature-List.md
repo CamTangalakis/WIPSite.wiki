@@ -5,6 +5,10 @@
 * Users can add tags to their project to search by later 
 * Users can search for other projects by name, tags, or other filters 
 
+## Comments (full CRUD)
+* Users can comment on others' projects if they are logged in 
+* Users can update and delete comments they've made
+
 ## Questions (full CRUD)
 * Users can add questions to their projects, asking for help, direction, or support
 * Users can edit and delete their questions
