@@ -13,3 +13,7 @@
 ## Answers (full CRUD)
 * Users can answer questions posed by other users
 * Users can edit and delete their answers 
+
+## Favorites (C/D)
+* Users can favorite projects they would like to try, follow, or share 
+* Users can favorite and unfavorite projects, which show up in the favorites page 
