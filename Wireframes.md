@@ -2,6 +2,7 @@
 
 ## Splash Page
 ![Splash Page](file:///C:/Users/camil/Downloads/IMG_1317.PNG)
+
 [file:///C:/Users/camil/Downloads/IMG_1317.PNG](Splash Page)
 
 ## Home Page 
