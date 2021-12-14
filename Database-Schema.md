@@ -8,11 +8,13 @@
 | email          | varchar(256) | not null, unique      |
 | hashedPassword | bytea        | not null              |
 
+
 ## Categories 
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
 | id             | integer      | primary key, not null |
 | category       | varchar(30)  | not null, unique      |
+
 
 ## Projects 
 | column name    | data type    | details               |
@@ -31,6 +33,7 @@
 * userId references Users table 
 * albumId references Albums table 
 
+
 ## Albums 
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
@@ -40,6 +43,7 @@
 
 * userId references Users table 
 * projectId references Projects table 
+
 
 ## Questions
 | column name    | data type    | details               |
@@ -53,6 +57,7 @@
 * projectId references Projects table 
 * userId references Users table 
 
+
 ## Answers 
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
@@ -65,6 +70,7 @@
 * userId references Users table 
 * questionId references Questions table 
 
+
 ## Comments 
 | column name    | data type    | details               |
 |----------------|--------------|-----------------------|
@@ -73,6 +79,17 @@
 | content        | text         | not null              |
 | projectId      | integer      | foreign key, not null |
 | userId         | integer      | foreign key, not null |
+
+* userId references Users table 
+* projectId references Projects table 
+
+
+## Favorites
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | primary key, not null |
+| userId         | integer      | foreign key, not null |
+| projectId      | integer      | foreign key, not null |
 
 * userId references Users table 
 * projectId references Projects table 
