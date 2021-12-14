@@ -1,7 +1,7 @@
 # Wireframes 
 
 ## Splash Page
-![Splash Page](file:///C:/Users/camil/Downloads/IMG_1317.PNG)
+![Splash Page](WikiImages/IMG_1317.PNG)
 
 ## Home Page 
 ![Home Page](file:///C:/Users/camil/Downloads/IMG_1322.PNG)
