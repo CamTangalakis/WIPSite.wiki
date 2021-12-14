@@ -13,4 +13,4 @@
 ![Project Page](https://github.com/CamTangalakis/WIPSite/issues/1#issue-1079179819)
 
 ## Search Page 
-![Search Page ](file:///C:/Users/camil/Downloads/IMG_1321.PNG)
+![Search Page ](https://github.com/CamTangalakis/WIPSite/issues/2#issue-1079184945)
