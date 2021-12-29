@@ -2,11 +2,11 @@
 `/`
 * The landing page for all new users 
 
-## Sign Up Modal 
+## Sign Up
 `/signup`
 * Users can add new credentials to create a new user, or log in as a guest user
 
-## Login Modal 
+## Login 
 `/login`
 * Users can enter valid credentials to log in, or log in as a guest user 
 
@@ -23,7 +23,7 @@
 * Beneath the project information, users can ask and answer questions about the project if they are logged in
 
 ## Add Project Modal
-`/project/new`
+`/newProject`
 * Users can create a new project, and add pictures, descriptions, instructions, categories, and tags if they are logged in 
 
 ## Edit Project Modal 
